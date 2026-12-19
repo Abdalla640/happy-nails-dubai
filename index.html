@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Happy Nails Salon — Dubai Mall | Happy Gel, BIAB, Acrylic, Russian Hard Gel</title>
 <meta name="description" content="Happy Nails Salon, Unit LG-144-2 Dubai Mall. Happy Gel AED 190, BIAB AED 280, Acrylic AED 350, Russian Hard Gel AED 355. Open daily 10:00–23:45. Book on WhatsApp +971 55 130 0076.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fff8f1'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia' font-size='24' fill='%237a2e44'>HN<%3ESF%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fff8f1'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia' font-size='24' fill='%237a2e44'>HN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@1,62..125,900&family=Cairo:wght@400;500;700;800;900&family=Inter+Tight:wght@300;400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -129,21 +129,22 @@ footer{background:#3d1a24;color:rgba(255,245,234,.6);text-align:center;padding:2
 /* CHECKOUT conditional */
 .checkout{direction:ltr;position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:95;width:min(780px,calc(100vw - 24px));padding:14px 20px;border-radius:999px;background:#40202c;color:#fbeef0;display:none;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 22px 54px rgba(0,0,0,.35)}
 .checkout.show{display:flex}
-.checkout a{padding:13px 26px;border-radius:999px;background:#eec9c4;color:#4a1f2e;font-weight:900;white-space:nowrap;min-height:50px;display:inline-flex;align-items:center}
+.checkout a,.checkout button{padding:13px 26px;border-radius:999px;background:#eec9c4;color:#4a1f2e;font-weight:900;white-space:nowrap;min-height:50px;display:inline-flex;align-items:center}
 .fly{position:fixed;z-index:120;border-radius:50%;object-fit:cover;pointer-events:none;box-shadow:0 16px 40px rgba(43,16,20,.4)}
+@media(max-width:560px){.checkout{padding:10px 12px;gap:10px;border-radius:26px}.checkout button{padding:11px 16px}#summaryBox{min-width:0}#summaryTotal{display:block;margin-inline-start:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style></head>
+.logo svg{width:100%;height:100%;display:block}.logo{background:none!important;border:0!important;overflow:visible}footer .flogo{display:inline-block;width:30px;height:30px;vertical-align:-9px;margin-inline-end:8px}footer .flogo svg{width:100%;height:100%;display:block}</style></head>
 <body>
 <a class="skip" href="#shop" data-i18n="skip">Skip to services</a>
 <div class="grain" aria-hidden="true"></div>
 <header class="nav">
-  <a class="brand" href="#hero" aria-label="Happy Nails Salon Dubai Mall"><span class="logo" aria-hidden="true">HN</span><span>HAPPY NAILS<small>DUBAI MALL · LG-144-2</small></span></a>
+  <a class="brand" href="#hero" aria-label="Happy Nails Salon Dubai Mall"><span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Happy Nails logo"><path d="M32 5c11 0 18 10 18 26 0 15-8 28-18 28S14 46 14 31C14 15 21 5 32 5z" fill="#7a2e44"/><path d="M21 18c3-5 7-8 11-8" stroke="#f6d9d4" stroke-width="3.5" stroke-linecap="round" fill="none"/><path d="M22 36c3 5 17 5 20 0" stroke="#fff8f1" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="25" cy="29" r="2.4" fill="#fff8f1"/><circle cx="39" cy="29" r="2.4" fill="#fff8f1"/></svg></span><span>HAPPY NAILS<small>DUBAI MALL · LG-144-2</small></span></a>
   <nav aria-label="Main">
     <a href="#hero" data-i18n="nav1">Treatments</a><a href="#story" data-i18n="nav2">The Ritual</a><a href="#shop" data-i18n="nav3">Services</a><a href="#reviews" data-i18n="nav5">Reviews</a><a href="#visit" data-i18n="nav4">Visit</a>
   </nav>
   <span class="chip hide" id="scrollPct" aria-hidden="true">0%</span>
   <button class="chip" id="langToggle" type="button" aria-label="Switch language / تبديل اللغة">العربية</button>
-  <a class="bookpill" id="navBook" href="#" target="_blank" rel="noopener"><span data-i18n="book">Book</span><span class="bagcount" id="bagCount">0</span></a>
+  <button type="button" class="bookpill" id="navBook" aria-label="Book on WhatsApp" aria-haspopup="dialog"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span data-i18n="book">Book</span><span class="bagcount" id="bagCount" aria-label="selected services">0</span></button>
 </header>
 <main>
 <section class="hero" id="hero" aria-label="Happy Nails treatments">
@@ -217,17 +218,17 @@ footer{background:#3d1a24;color:rgba(255,245,234,.6);text-align:center;padding:2
       <h2 data-i18n="visitTitle">Happy Nails Salon, Dubai Mall</h2>
       <p data-i18n="visitText">Unit LG-144-2, Sheikh Mohammed bin Rashid Blvd, Dubai Mall (lower ground floor). Open daily 10:00–23:45. Message on WhatsApp to reserve your set.</p>
       <p dir="ltr" style="font-weight:800;opacity:1">WhatsApp +971 55 130 0076</p>
-      <a class="wabtn" id="visitWa" href="#" target="_blank" rel="noopener" data-i18n="visitBtn">Book on WhatsApp</a>
+      <a class="wabtn" id="visitWa" href="https://wa.me/971551300076" target="_blank" rel="noopener" data-i18n="visitBtn">Book on WhatsApp</a>
     </div>
     <iframe title="Happy Nails Salon, Dubai Mall map" loading="lazy" src="https://www.google.com/maps?q=Happy+Nails+Salon+Dubai+Mall+LG-144-2&output=embed"></iframe>
   </div>
 </section>
 </main>
-<footer>© <span id="year"></span> Happy Nails Salon — Unit LG-144-2, Dubai Mall · <span data-i18n="foot">Prices in AED, confirmed at booking.</span></footer>
+<footer><span class="flogo" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Happy Nails logo"><path d="M32 5c11 0 18 10 18 26 0 15-8 28-18 28S14 46 14 31C14 15 21 5 32 5z" fill="#7a2e44"/><path d="M21 18c3-5 7-8 11-8" stroke="#f6d9d4" stroke-width="3.5" stroke-linecap="round" fill="none"/><path d="M22 36c3 5 17 5 20 0" stroke="#fff8f1" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="25" cy="29" r="2.4" fill="#fff8f1"/><circle cx="39" cy="29" r="2.4" fill="#fff8f1"/></svg></span>© <span id="year"></span> Happy Nails Salon — Unit LG-144-2, Dubai Mall · <span data-i18n="foot">Prices in AED, confirmed at booking.</span></footer>
 
 <aside class="checkout" id="checkout" aria-label="Booking summary">
   <div id="summaryBox"><strong id="summaryCount"></strong><span id="summaryTotal" style="opacity:.75;margin-inline-start:10px"></span></div>
-  <a id="checkoutWa" href="#" target="_blank" rel="noopener" data-i18n="checkout">Confirm on WhatsApp</a>
+  <button type="button" id="checkoutWa" data-i18n="checkout" aria-haspopup="dialog">Choose date &amp; time</button>
 </aside>
 
 <script>
@@ -244,10 +245,10 @@ const SALON_DATA={
   {id:"russian",label:{en:"Russian Hard Gel",ar:"هارد جل روسي"},line1:{en:"RUSSIAN",ar:"هارد جل"},line2:{en:"HARD GEL",ar:"روسي"},sticker:{en:"AED\n355",ar:"355\nدرهم"},price:355,priceLabel:{en:"AED 355",ar:"355 د.إ"},desc:{en:"Russian hard-gel structure — precise cuticle work, balanced apex, weightless strength.",ar:"بنية هارد جل روسية — عناية دقيقة بالجلد وتوازن مثالي وقوة خفيفة."},image:IMG[3],c1:"#7d4a63",c2:"#3d1a2e"}
  ],
  services:[
-  {id:"s1",name:{en:"Happy Gel",ar:"هابي جل"},cat:{en:"Signature",ar:"المميز"},price:190,img:IMG[0],desc:{en:"Signature gel set, glossy salon finish.",ar:"طقم جل مميز بلمعة صالون أنيقة."}},
-  {id:"s2",name:{en:"BIAB",ar:"بياب"},cat:{en:"Natural nail",ar:"ظفر طبيعي"},price:280,img:IMG[1],desc:{en:"Builder overlay that supports natural growth.",ar:"طبقة مقوية تدعم نمو الظفر الطبيعي."}},
-  {id:"s3",name:{en:"Acrylic",ar:"أكريليك"},cat:{en:"Full set",ar:"طقم كامل"},price:350,img:IMG[2],desc:{en:"Sculpted full set, high-gloss finish.",ar:"طقم كامل منحوت بلمعة عالية."}},
-  {id:"s4",name:{en:"Russian Hard Gel",ar:"هارد جل روسي"},cat:{en:"Structured",ar:"بنية مدروسة"},price:355,img:IMG[3],desc:{en:"Precise structure, weightless strength.",ar:"بنية دقيقة وقوة خفيفة."}}
+  {id:"happygel",name:{en:"Happy Gel",ar:"هابي جل"},cat:{en:"Signature",ar:"المميز"},price:190,img:IMG[0],desc:{en:"Signature gel set, glossy salon finish.",ar:"طقم جل مميز بلمعة صالون أنيقة."}},
+  {id:"biab",name:{en:"BIAB",ar:"بياب"},cat:{en:"Natural nail",ar:"ظفر طبيعي"},price:280,img:IMG[1],desc:{en:"Builder overlay that supports natural growth.",ar:"طبقة مقوية تدعم نمو الظفر الطبيعي."}},
+  {id:"acrylic",name:{en:"Acrylic",ar:"أكريليك"},cat:{en:"Full set",ar:"طقم كامل"},price:350,img:IMG[2],desc:{en:"Sculpted full set, high-gloss finish.",ar:"طقم كامل منحوت بلمعة عالية."}},
+  {id:"russian",name:{en:"Russian Hard Gel",ar:"هارد جل روسي"},cat:{en:"Structured",ar:"بنية مدروسة"},price:355,img:IMG[3],desc:{en:"Precise structure, weightless strength.",ar:"بنية دقيقة وقوة خفيفة."}}
  ],
  storyChapters:[
   {eyebrow:{en:"01 · ARRIVE",ar:"01 · الوصول"},title:{en:"Inside Dubai Mall.",ar:"داخل دبي مول."},sub:{en:"Unit LG-144-2, lower ground floor.",ar:"وحدة LG-144-2، الطابق الأرضي السفلي."}},
@@ -257,8 +258,8 @@ const SALON_DATA={
  ]
 };
 const I18N={
- en:{skip:"Skip to services",nav1:"Treatments",nav2:"The Ritual",nav3:"Services",nav4:"Visit",nav5:"Reviews",book:"Book",add:"Add to booking",shopKicker:"Price list · AED",shopTitle:"Choose your set, book in one tap",shopSub:"Real published prices at Unit LG-144-2, Dubai Mall — open daily 10:00–23:45. Select a service and confirm instantly on WhatsApp.",galKicker:"Real photos",galTitle:"From the salon, unfiltered",revKicker:"Client reviews",revTitle:"What clients say",revNote:"Real published reviews, quoted as written. Google rating 4.3 from about 560 reviews; Fresha 4.9 from 11 reviews.",visitKicker:"Visit",visitTitle:"Happy Nails Salon, Dubai Mall",visitText:"Unit LG-144-2, Sheikh Mohammed bin Rashid Blvd, Dubai Mall (lower ground floor). Open daily 10:00–23:45. Message on WhatsApp to reserve your set.",visitBtn:"Book on WhatsApp",foot:"Prices in AED, confirmed at booking.",checkout:"Confirm on WhatsApp",selected:"selected",addBtn:"Add to booking",added:"Added ✓",total:"Total",hello:"Hello Happy Nails, I would like to book:",enquiry:"Hello Happy Nails, I would like to ask about appointments at Dubai Mall."},
- ar:{skip:"تخطي إلى الخدمات",nav1:"العلاجات",nav2:"التجربة",nav3:"الخدمات",nav4:"الزيارة",nav5:"الآراء",book:"احجزي",add:"أضيفي للحجز",shopKicker:"قائمة الأسعار · درهم",shopTitle:"اختاري طقمك واحجزي بضغطة",shopSub:"أسعار حقيقية معلنة في وحدة LG-144-2 بدبي مول — مفتوح يوميًا 10:00–23:45. اختاري خدمة وأكدي فورًا عبر واتساب.",galKicker:"صور حقيقية",galTitle:"من الصالون مباشرة",revKicker:"آراء العميلات",revTitle:"ماذا تقول العميلات",revNote:"آراء حقيقية منشورة كما كُتبت. تقييم جوجل 4.3 من نحو 560 رأيًا؛ وفريشا 4.9 من 11 رأيًا.",visitKicker:"الزيارة",visitTitle:"صالون هابي نيلز، دبي مول",visitText:"وحدة LG-144-2، شارع الشيخ محمد بن راشد، دبي مول (الطابق الأرضي السفلي). مفتوح يوميًا 10:00–23:45. راسلينا عبر واتساب لحجز طقمك.",visitBtn:"احجزي عبر واتساب",foot:"الأسعار بالدرهم وتؤكد عند الحجز.",checkout:"تأكيد عبر واتساب",selected:"مختارة",addBtn:"أضيفي للحجز",added:"تمت الإضافة ✓",total:"الإجمالي",hello:"مرحبًا هابي نيلز، أود حجز:",enquiry:"مرحبًا هابي نيلز، أود الاستفسار عن المواعيد في دبي مول."}
+ en:{skip:"Skip to services",nav1:"Treatments",nav2:"The Ritual",nav3:"Services",nav4:"Visit",nav5:"Reviews",book:"Book",add:"Add to booking",shopKicker:"Price list · AED",shopTitle:"Choose your set, book in one tap",shopSub:"Real published prices at Unit LG-144-2, Dubai Mall — open daily 10:00–23:45. Select a service and confirm instantly on WhatsApp.",galKicker:"Real photos",galTitle:"From the salon, unfiltered",revKicker:"Client reviews",revTitle:"What clients say",revNote:"Real published reviews, quoted as written. Google rating 4.3 from about 560 reviews; Fresha 4.9 from 11 reviews.",visitKicker:"Visit",visitTitle:"Happy Nails Salon, Dubai Mall",visitText:"Unit LG-144-2, Sheikh Mohammed bin Rashid Blvd, Dubai Mall (lower ground floor). Open daily 10:00–23:45. Message on WhatsApp to reserve your set.",visitBtn:"Book on WhatsApp",foot:"Prices in AED, confirmed at booking.",checkout:"Choose date & time",selected:"selected",addBtn:"Add to booking",added:"Added ✓",total:"Total",hello:"Hello Happy Nails, I would like to book:",enquiry:"Hello Happy Nails, I would like to ask about appointments at Dubai Mall."},
+ ar:{skip:"تخطي إلى الخدمات",nav1:"العلاجات",nav2:"التجربة",nav3:"الخدمات",nav4:"الزيارة",nav5:"الآراء",book:"احجزي",add:"أضيفي للحجز",shopKicker:"قائمة الأسعار · درهم",shopTitle:"اختاري طقمك واحجزي بضغطة",shopSub:"أسعار حقيقية معلنة في وحدة LG-144-2 بدبي مول — مفتوح يوميًا 10:00–23:45. اختاري خدمة وأكدي فورًا عبر واتساب.",galKicker:"صور حقيقية",galTitle:"من الصالون مباشرة",revKicker:"آراء العميلات",revTitle:"ماذا تقول العميلات",revNote:"آراء حقيقية منشورة كما كُتبت. تقييم جوجل 4.3 من نحو 560 رأيًا؛ وفريشا 4.9 من 11 رأيًا.",visitKicker:"الزيارة",visitTitle:"صالون هابي نيلز، دبي مول",visitText:"وحدة LG-144-2، شارع الشيخ محمد بن راشد، دبي مول (الطابق الأرضي السفلي). مفتوح يوميًا 10:00–23:45. راسلينا عبر واتساب لحجز طقمك.",visitBtn:"احجزي عبر واتساب",foot:"الأسعار بالدرهم وتؤكد عند الحجز.",checkout:"اختاري التاريخ والوقت",selected:"مختارة",addBtn:"أضيفي للحجز",added:"تمت الإضافة ✓",total:"الإجمالي",hello:"مرحبًا هابي نيلز، أود حجز:",enquiry:"مرحبًا هابي نيلز، أود الاستفسار عن المواعيد في دبي مول."}
 };
 let lang="en",activeIdx=0,qty=1,busy=false;
 const selected=new Map();
@@ -269,7 +270,7 @@ if(window.gsap&&window.ScrollTrigger)gsap.registerPlugin(ScrollTrigger);
 (()=>{let pts=[];for(let i=0;i<64;i++){let r=i%2?43:51,a=Math.PI*i/32;pts.push((r*Math.cos(a)).toFixed(1)+","+(r*Math.sin(a)).toFixed(1));}$("stickerPoly").setAttribute("points",pts.join(" "));})();
 /* orbiting orbs */
 const orbPos=[[0,6,88],[-2,58,70],[84,78,76],[76,-2,60],[4,84,54],[-4,32,52]];
-const orbs=orbPos.map((p,i)=>{let d=document.createElement("div");d.className="orb";d.style.cssText=`left:${p[0]}%;top:${p[1]}%;width:${p[2]}px;height:${p[2]}px`;d.innerHTML=`<img alt="">`;$("stageArt").appendChild(d);return d;});
+const orbs=orbPos.map((p,i)=>{let d=document.createElement("div");d.className="orb";d.style.cssText=`left:${p[0]}%;top:${p[1]}%;width:${p[2]}px;height:${p[2]}px`;d.setAttribute("aria-hidden","true");d.innerHTML=`<img alt="">`;$("stageArt").appendChild(d);return d;});
 function grad(el,t){el.style.background=`radial-gradient(120% 120% at 8% 0%, ${t.c1} 0%, ${t.c2} 78%)`;}
 function splitTitle(t){
  const mk=(txt,cls)=>{let s=document.createElement("span");s.className="line "+cls;
@@ -329,12 +330,14 @@ function changeTo(idx){
 SALON_DATA.treatments.forEach((t,i)=>{
  let b=document.createElement("button");b.type="button";b.setAttribute("role","tab");
  b.setAttribute("aria-label",t.label.en+" — "+t.priceLabel.en);
- b.innerHTML=`<img src="${t.image}" alt="">`;
+ b.innerHTML=`<img src="${t.image}" alt="${t.label.en} — Happy Nails, Dubai Mall">`;
  b.addEventListener("click",()=>changeTo(i));$("selector").appendChild(b);
 });
 $("prevBtn").addEventListener("click",()=>changeTo(activeIdx-1));
 $("nextBtn").addEventListener("click",()=>changeTo(activeIdx+1));
 addEventListener("keydown",e=>{
+ if(e.target.closest("input,textarea,select,[contenteditable]"))return;
+ const r=$("hero").getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
  if(e.key==="ArrowDown"||e.key==="ArrowRight")changeTo(activeIdx+1);
  if(e.key==="ArrowUp"||e.key==="ArrowLeft")changeTo(activeIdx-1);
 });
@@ -367,7 +370,7 @@ function flyToBag(fromEl,imgSrc,done){
   .to(img,{y:b.top-(a.top-10),scale:.3,rotation:540,duration:.42,ease:"power1.in"},.52);
 }
 $("heroAdd").addEventListener("click",e=>{
- const t=SALON_DATA.treatments[activeIdx],key="hero-"+t.id,prev=selected.get(key);
+ const t=SALON_DATA.treatments[activeIdx],key=t.id,prev=selected.get(key);
  flyToBag(e.currentTarget,t.image,()=>{
    selected.set(key,{name:t.label,price:t.price,qty:(prev?prev.qty:0)+qty});
    qty=1;updatePrice();renderSummary();pop($("bagCount"));
@@ -401,7 +404,7 @@ function renderSummary(){
  $("summaryTotal").textContent=`${I18N[lang].total}: ${total} AED`;
  let msg=lines.length?`${I18N[lang].hello}\n${lines.join("\n")}\n${I18N[lang].total}: ${total} AED`:I18N[lang].enquiry;
  let url=`https://wa.me/${SALON_DATA.whatsappNumber}?text=${encodeURIComponent(msg)}`;
- $("checkoutWa").href=url;$("navBook").href=url;$("visitWa").href=url;
+ $("visitWa").href=url;if(window.__bkRefresh)window.__bkRefresh();
 }
 /* gallery */
 $("galleryGrid").innerHTML=IMG.slice(0,6).map((src,i)=>`<img src="${src}" alt="Happy Nails Dubai Mall photo ${i+1}" loading="lazy">`).join("");
@@ -450,12 +453,171 @@ function setLang(l){
  document.querySelector("footer").dir=l==="ar"?"rtl":"ltr";
  $("summaryBox").dir=l==="ar"?"rtl":"ltr";$("heroCopy").dir=l==="ar"?"rtl":"ltr";$("heroCopy").style.textAlign=l==="ar"?"right":"left";
  $("langToggle").textContent=l==="ar"?"English":"العربية";
- document.querySelectorAll("[data-i18n]").forEach(el=>{el.textContent=I18N[l][el.dataset.i18n];});
- curChapter=-1;setChapter(Math.max(0,Math.min(3,curChapter<0?0:curChapter)));
+ document.querySelectorAll("[data-i18n]").forEach(el=>{const v=I18N[l][el.dataset.i18n];if(v)el.textContent=v;});
+ const keepChapter=curChapter;curChapter=-1;setChapter(keepChapter<0?0:keepChapter);
  renderHero(activeIdx);renderShop();renderSummary();onScroll();
 }
 $("langToggle").addEventListener("click",()=>setLang(lang==="en"?"ar":"en"));
 renderHero(0);renderShop();renderSummary();onScroll();
 addEventListener("load",()=>setTimeout(burst,120));
 </script>
+
+<!-- Booking flow: service -> preferred date (next 30 days) -> preferred time -> name (optional) -> WhatsApp.
+     Preferred only: the salon confirms availability on WhatsApp. No live availability is shown or implied. -->
+<style>
+.wa-ico{width:20px;height:20px;flex:none;display:inline-block;vertical-align:-4px}
+.bk-overlay{position:fixed;inset:0;z-index:140;background:rgba(30,16,20,.55);backdrop-filter:blur(6px);display:none}
+.bk-overlay.open{display:block}
+.bk-panel{position:absolute;top:0;inset-inline-end:0;height:100dvh;width:min(460px,100vw);background:#fffdfa;color:#34252a;overflow-y:auto;overscroll-behavior:contain;padding:22px 22px 28px;box-shadow:-24px 0 60px rgba(0,0,0,.28);font-family:inherit}
+.bk-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:6px}
+.bk-head h3{font-size:26px;line-height:1.1;font-weight:900;letter-spacing:-.01em}
+.bk-sub{font-size:13.5px;line-height:1.55;opacity:.72;margin-bottom:18px}
+.bk-x{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(52,37,42,.18);background:#fff;font-size:16px;cursor:pointer}
+.bk-step{margin:20px 0 10px;font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;opacity:.65;display:flex;gap:8px;align-items:center}
+.bk-step i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#34252a;color:#fff;display:grid;place-items:center;font-size:11px;letter-spacing:0}
+.bk-svc{display:flex;flex-direction:column;gap:9px;max-height:36dvh;overflow-y:auto;padding:2px;overscroll-behavior:contain}
+.bk-svc button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:start;width:100%;padding:13px 15px;border-radius:16px;border:1.5px solid rgba(52,37,42,.16);background:#fff;cursor:pointer;font:inherit;font-weight:700;font-size:14.5px;min-height:52px}
+.bk-svc button small{display:block;font-weight:600;opacity:.6;font-size:12px;margin-top:2px}
+.bk-svc button .bk-price{white-space:nowrap;font-weight:900}
+.bk-svc button[aria-pressed="true"]{border-color:#128c4a;background:#eafaf0;box-shadow:inset 0 0 0 1px #128c4a}
+.bk-svc button[aria-pressed="true"] .bk-price{color:#0b6e39}
+.bk-dates{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.bk-dates button{flex:none;width:58px;padding:10px 0 9px;border-radius:16px;border:1.5px solid rgba(52,37,42,.16);background:#fff;cursor:pointer;font:inherit;scroll-snap-align:start}
+.bk-dates button small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.bk-dates button b{display:block;font-size:18px;line-height:1.15}
+.bk-dates button span{display:block;font-size:10.5px;font-weight:700;opacity:.6}
+.bk-dates button[aria-pressed="true"],.bk-times button[aria-pressed="true"]{background:#34252a;color:#fff;border-color:#34252a}
+.bk-dates button[aria-pressed="true"] small,.bk-dates button[aria-pressed="true"] span{opacity:.8}
+.bk-times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bk-times button{padding:11px 0;border-radius:999px;border:1.5px solid rgba(52,37,42,.16);background:#fff;cursor:pointer;font:inherit;font-weight:800;font-size:13.5px;min-height:44px}
+.bk-times button:disabled{opacity:.32;cursor:not-allowed;text-decoration:line-through}
+.bk-name{width:100%;padding:14px 16px;border-radius:16px;border:1.5px solid rgba(52,37,42,.16);font:inherit;background:#fff}
+.bk-summary{margin-top:22px;background:#f7efe9;border:1px solid rgba(52,37,42,.12);border-radius:18px;padding:16px;font-size:14px;line-height:1.65}
+.bk-summary b.bk-sum-title{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.65;margin-bottom:6px}
+.bk-hint{font-size:13px;font-weight:700;color:#9c3d2e;margin-top:12px;min-height:18px}
+.bk-confirm{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;width:100%;padding:17px;border-radius:999px;background:#1faa55;color:#fff;font-weight:900;font-size:16px;text-decoration:none;box-shadow:0 14px 32px rgba(18,140,74,.32)}
+.bk-confirm[aria-disabled="true"]{background:#b9aca6;box-shadow:none;cursor:not-allowed}
+.bk-note{font-size:12.5px;line-height:1.6;opacity:.68;margin-top:12px;text-align:center}
+@media(max-width:560px){.bk-panel{padding:18px 16px 24px}.bk-times{grid-template-columns:repeat(3,1fr)}}
+</style>
+<div class="bk-overlay" id="bkOverlay">
+ <div class="bk-panel" id="bkPanel" role="dialog" aria-modal="true" aria-labelledby="bkTitle">
+  <div class="bk-head"><h3 id="bkTitle"></h3><button type="button" class="bk-x" id="bkClose" aria-label="Close">✕</button></div>
+  <p class="bk-sub" id="bkSub"></p>
+  <p class="bk-step"><i>1</i><span id="bkStep1"></span></p><div class="bk-svc" id="bkSvc"></div>
+  <p class="bk-step"><i>2</i><span id="bkStep2"></span></p><div class="bk-dates" id="bkDates" role="group"></div>
+  <p class="bk-step"><i>3</i><span id="bkStep3"></span></p><div class="bk-times" id="bkTimes" role="group"></div>
+  <p class="bk-step"><i>4</i><span id="bkStep4"></span></p>
+  <input class="bk-name" id="bkName" type="text" maxlength="60" autocomplete="name">
+  <div class="bk-summary" id="bkSummary" aria-live="polite"></div>
+  <p class="bk-hint" id="bkHint" aria-live="polite"></p>
+  <a class="bk-confirm" id="bkConfirm" target="_blank" rel="noopener" aria-disabled="true"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span id="bkConfirmText"></span></a>
+  <p class="bk-note" id="bkNote"></p>
+ </div>
+</div>
+<script>
+(function(){
+"use strict";
+var CFG = {whatsapp:"971551300076",openHour:10,lastHour:22,openers:["navBook","checkoutWa"],langBtn:"langToggle",
+ services:function(){return SALON_DATA.services.map(function(s){return{id:s.id,name:s.name[lang],meta:s.cat[lang]+" · Dubai Mall",priceLabel:lang==="ar"?s.price+" د.إ":"AED "+s.price,selected:selected.has(s.id)}})},
+ toggle:function(id){var s=SALON_DATA.services.find(function(x){return x.id===id});if(!s)return;if(selected.has(id))selected.delete(id);else selected.set(id,{name:s.name,price:s.price,qty:1});renderShop();renderSummary()},
+ lines:function(){var out=[];selected.forEach(function(it){out.push("• "+it.name[lang]+" ×"+it.qty+" — AED "+(it.price*it.qty))});return out},
+ totalLabel:function(){var total=0,n=0;selected.forEach(function(it){total+=it.price*it.qty;n+=it.qty});return n?("AED "+total):""},
+ hello:function(){return lang==="ar"?"مرحبًا هابي نيلز (دبي مول)، أود حجز:":"Hello Happy Nails (Dubai Mall), I would like to book:"},
+ pleaseConfirm:function(){return lang==="ar"?"من فضلكم أكدوا توفر هذا الموعد. شكرًا!":"Please confirm if this preferred time is available. Thank you!"}};
+var T = {
+ en:{title:"Book your appointment",sub:"Choose a service, then your preferred date and time. The salon confirms availability on WhatsApp — nothing is charged online.",
+  s1:"Service",s2:"Preferred date · next 30 days",s3:"Preferred time",s4:"Your name (optional)",namePh:"e.g. Sara",
+  summary:"Your booking",none:"No service selected yet.",total:"Estimated total",toConfirm:"price to confirm on WhatsApp",
+  prefDate:"Preferred date",prefTime:"Preferred time",name:"Name",confirm:"Confirm on WhatsApp",
+  note:"This is a preferred date and time only. The salon will confirm your appointment on WhatsApp.",
+  needSvc:"Please choose a service first.",needDate:"Please choose a preferred date.",needTime:"Please choose a preferred time.",
+  today:"Today",close:"Close booking"},
+ ar:{title:"احجزي موعدكِ",sub:"اختاري الخدمة ثم التاريخ والوقت المفضلين. الصالون يؤكد التوفر عبر واتساب — لا يُخصم أي مبلغ إلكترونياً.",
+  s1:"الخدمة",s2:"التاريخ المفضل · خلال 30 يوماً",s3:"الوقت المفضل",s4:"اسمكِ (اختياري)",namePh:"مثال: سارة",
+  summary:"حجزكِ",none:"لم يتم اختيار خدمة بعد.",total:"الإجمالي التقديري",toConfirm:"يُؤكد السعر على واتساب",
+  prefDate:"التاريخ المفضل",prefTime:"الوقت المفضل",name:"الاسم",confirm:"تأكيد عبر واتساب",
+  note:"هذا تاريخ ووقت مفضلان فقط. سيؤكد الصالون موعدكِ عبر واتساب.",
+  needSvc:"اختاري خدمة أولاً من فضلكِ.",needDate:"اختاري التاريخ المفضل من فضلكِ.",needTime:"اختاري الوقت المفضل من فضلكِ.",
+  today:"اليوم",close:"إغلاق الحجز"}
+};
+var selDate=null, selTime=null, lastFocus=null;
+function $(id){return document.getElementById(id)}
+function L(){return (typeof lang!=="undefined"&&lang==="ar")?"ar":"en"}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function fmtDate(d){return d.toLocaleDateString(L()==="ar"?"ar-AE":"en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}
+function fmtTime(t){var p=t.split(":"),h=+p[0];if(L()==="ar")return t;var ap=h>=12?"PM":"AM",h12=h%12||12;return h12+":"+p[1]+" "+ap}
+function dates(){var out=[],now=new Date();for(var i=0;i<30;i++){var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);out.push(d)}return out}
+function slots(){var out=[];for(var h=CFG.openHour;h<=CFG.lastHour;h++)out.push((h<10?"0":"")+h+":00");return out}
+function isPast(d,t){var now=new Date(),p=t.split(":");var dt=new Date(d.getFullYear(),d.getMonth(),d.getDate(),+p[0],+p[1]);return dt<=now}
+function render(){
+ var t=T[L()],panel=$("bkPanel");panel.dir=L()==="ar"?"rtl":"ltr";
+ $("bkTitle").textContent=t.title;$("bkSub").textContent=t.sub;
+ $("bkStep1").textContent=t.s1;$("bkStep2").textContent=t.s2;$("bkStep3").textContent=t.s3;$("bkStep4").textContent=t.s4;
+ $("bkName").placeholder=t.namePh;$("bkConfirmText").textContent=t.confirm;$("bkNote").textContent=t.note;
+ $("bkClose").setAttribute("aria-label",t.close);
+ /* services */
+ $("bkSvc").innerHTML=CFG.services().map(function(s){
+   return '<button type="button" data-svc="'+esc(s.id)+'" aria-pressed="'+(s.selected?"true":"false")+'"><span>'+esc(s.name)+(s.meta?'<small>'+esc(s.meta)+'</small>':'')+'</span><span class="bk-price">'+esc(s.priceLabel)+'</span></button>';
+ }).join("");
+ Array.prototype.forEach.call($("bkSvc").querySelectorAll("[data-svc]"),function(b){
+   b.addEventListener("click",function(){CFG.toggle(b.getAttribute("data-svc"));render()});
+ });
+ /* dates: next 30 days */
+ var ds=dates();
+ if(selDate && selDate<ds[0]) selDate=null;
+ $("bkDates").innerHTML=ds.map(function(d,i){
+   var on=selDate&&d.getTime()===selDate.getTime();
+   return '<button type="button" data-date="'+i+'" aria-pressed="'+(on?"true":"false")+'" aria-label="'+esc(fmtDate(d))+'"><small>'+esc(i===0?t.today:d.toLocaleDateString(L()==="ar"?"ar-AE":"en-GB",{weekday:"short"}))+'</small><b>'+d.getDate()+'</b><span>'+esc(d.toLocaleDateString(L()==="ar"?"ar-AE":"en-GB",{month:"short"}))+'</span></button>';
+ }).join("");
+ Array.prototype.forEach.call($("bkDates").querySelectorAll("[data-date]"),function(b){
+   b.addEventListener("click",function(){selDate=ds[+b.getAttribute("data-date")];if(selTime&&isPast(selDate,selTime))selTime=null;render()});
+ });
+ /* times: preferred slots inside opening hours, past times today disabled */
+ var ref=selDate||ds[0];
+ $("bkTimes").innerHTML=slots().map(function(s){
+   var dis=isPast(ref,s);
+   return '<button type="button" data-time="'+s+'" '+(dis?"disabled":"")+' aria-pressed="'+(selTime===s?"true":"false")+'">'+esc(fmtTime(s))+'</button>';
+ }).join("");
+ Array.prototype.forEach.call($("bkTimes").querySelectorAll("[data-time]"),function(b){
+   b.addEventListener("click",function(){selTime=b.getAttribute("data-time");render()});
+ });
+ /* summary + WhatsApp message */
+ var lines=CFG.lines(), name=$("bkName").value.trim();
+ var html='<b class="bk-sum-title">'+esc(t.summary)+'</b>';
+ html+= lines.length? lines.map(function(x){return esc(x)}).join("<br>") : esc(t.none);
+ if(lines.length&&CFG.totalLabel()) html+="<br><b>"+esc(t.total)+": "+esc(CFG.totalLabel())+"</b>";
+ if(selDate) html+="<br>"+esc(t.prefDate)+": <b>"+esc(fmtDate(selDate))+"</b>";
+ if(selTime) html+="<br>"+esc(t.prefTime)+": <b>"+esc(fmtTime(selTime))+"</b>";
+ if(name) html+="<br>"+esc(t.name)+": <b>"+esc(name)+"</b>";
+ $("bkSummary").innerHTML=html;
+ var missing=!lines.length?t.needSvc:(!selDate?t.needDate:(!selTime?t.needTime:""));
+ $("bkHint").textContent=missing;
+ var a=$("bkConfirm");
+ if(missing){a.setAttribute("aria-disabled","true");a.removeAttribute("href")}
+ else{
+   a.setAttribute("aria-disabled","false");
+   var msg=CFG.hello()+"\n"+lines.join("\n");
+   if(CFG.totalLabel()) msg+="\n"+t.total+": "+CFG.totalLabel();
+   msg+="\n"+t.prefDate+": "+fmtDate(selDate)+"\n"+t.prefTime+": "+fmtTime(selTime);
+   if(name) msg+="\n"+t.name+": "+name;
+   msg+="\n"+CFG.pleaseConfirm();
+   a.href="https://wa.me/"+CFG.whatsapp+"?text="+encodeURIComponent(msg);
+ }
+}
+function open(){lastFocus=document.activeElement;render();$("bkOverlay").classList.add("open");document.body.style.overflow="hidden";$("bkClose").focus()}
+function close(){$("bkOverlay").classList.remove("open");document.body.style.overflow="";if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+$("bkClose").addEventListener("click",close);
+$("bkOverlay").addEventListener("click",function(e){if(e.target===$("bkOverlay"))close()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&$("bkOverlay").classList.contains("open"))close()});
+$("bkName").addEventListener("input",render);
+$("bkConfirm").addEventListener("click",function(e){if($("bkConfirm").getAttribute("aria-disabled")==="true"){e.preventDefault();$("bkHint").scrollIntoView({block:"nearest"})}});
+CFG.openers.forEach(function(id){var el=$(id);if(el)el.addEventListener("click",function(e){e.preventDefault();open()})});
+var langBtn=$(CFG.langBtn);if(langBtn)langBtn.addEventListener("click",function(){setTimeout(render,0)});
+window.__bkRefresh=function(){if($("bkOverlay").classList.contains("open"))render()};
+window.__bkOpen=open;
+if(location.hash==="#book")open();
+})();
+</script>
+
 </body></html>
